@@ -1,0 +1,11 @@
+#root {
+  max-width: 1280px;
+  margin:auto;
+  padding: 2rem;
+  text-align: center;
+  background-color: rgb(72, 77, 69);
+  border-radius: 35px;
+  opacity: 0.7;
+  margin-top: 80px;
+}
+
